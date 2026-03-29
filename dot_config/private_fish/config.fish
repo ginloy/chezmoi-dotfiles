@@ -19,6 +19,9 @@ end
 if test -f "/home/linuxbrew/.linuxbrew/bin/brew"
     eval (/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 end
+if type -q sccache
+    set -x RUSTC_WRAPPER sccache
+end
 
 if status is-interactive
     # Commands to run in interactive sessions can go here
