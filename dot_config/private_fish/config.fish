@@ -27,9 +27,9 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
     starship init fish | source
 
-    if test -f ~/.cache/matugen/sequences
-        cat ~/.cache/matugen/sequences | tr -d '[:space:]' | cat
-    end
+    # if test -f ~/.cache/matugen/sequences
+    #     cat ~/.cache/matugen/sequences | tr -d '[:space:]' | cat
+    # end
     zoxide init fish | source
     fastfetch
 end
