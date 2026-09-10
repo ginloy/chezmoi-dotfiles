@@ -12,9 +12,6 @@ fish_add_path "$HOME/.bun/bin"
 fish_add_path "$HOME/.cache/.bun/bin"
 fish_add_path "$HOME/.ghcup/bin"
 alias lg="lazygit"
-if test -f "$HOME/export-esp.sh"
-    bass source "$HOME/export-esp.sh"
-end
 if test -f "/home/linuxbrew/.linuxbrew/bin/brew"
     eval (/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 end
