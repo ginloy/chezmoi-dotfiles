@@ -11,6 +11,7 @@ fish_add_path "$HOME/go/bin"
 fish_add_path "$HOME/.bun/bin"
 fish_add_path "$HOME/.cache/.bun/bin"
 fish_add_path "$HOME/.ghcup/bin"
+fish_add_path "$HOME/.krew/bin"
 alias lg="lazygit"
 if test -f "/home/linuxbrew/.linuxbrew/bin/brew"
     eval (/home/linuxbrew/.linuxbrew/bin/brew shellenv)
