@@ -1,6 +1,13 @@
-[build]
-target-dir = "cargo-target"
-
 [target.x86_64-unknown-linux-gnu]
 linker = "clang"
 rustflags = ["-C", "link-arg=-fuse-ld=mold"]
+
+[build]
+build-dir = ".cargo-build"
+rustc-wrapper = "sccache"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
